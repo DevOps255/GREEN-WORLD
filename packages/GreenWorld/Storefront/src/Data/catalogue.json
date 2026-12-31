@@ -1,0 +1,134 @@
+{
+    "categories": [
+        {
+            "slug": "thes-boissons",
+            "name": "Thés & boissons",
+            "description": "Thés, café et boissons en sachets de la gamme Green World.",
+            "position": 1
+        },
+        {
+            "slug": "vitamines-mineraux",
+            "name": "Vitamines & minéraux",
+            "description": "Compléments alimentaires du quotidien, en comprimés ou en capsules.",
+            "position": 2
+        },
+        {
+            "slug": "soins-hygiene",
+            "name": "Soins & hygiène",
+            "description": "Produits pour la toilette et l’hygiène de tous les jours.",
+            "position": 3
+        }
+    ],
+    "products": [
+        {
+            "sku": "GW-BOI-001",
+            "name": "Kuding Plus Tea",
+            "category": "thes-boissons",
+            "price": 0,
+            "quantity": 0,
+            "weight": 0.2,
+            "short_description": "Thé de la gamme Green World, présenté en sachets.",
+            "description": "Thé de la gamme Green World, présenté en sachets. Le mode d’emploi et la composition figurent sur l’emballage."
+        },
+        {
+            "sku": "GW-BOI-002",
+            "name": "Energy Tea",
+            "category": "thes-boissons",
+            "price": 0,
+            "quantity": 0,
+            "weight": 0.2,
+            "short_description": "Thé de la gamme Green World, présenté en sachets.",
+            "description": "Thé de la gamme Green World, présenté en sachets. Le mode d’emploi et la composition figurent sur l’emballage."
+        },
+        {
+            "sku": "GW-BOI-003",
+            "name": "Pine Pollen Tea",
+            "category": "thes-boissons",
+            "price": 0,
+            "quantity": 0,
+            "weight": 0.2,
+            "short_description": "Thé de la gamme Green World, présenté en sachets.",
+            "description": "Thé de la gamme Green World, présenté en sachets. Le mode d’emploi et la composition figurent sur l’emballage."
+        },
+        {
+            "sku": "GW-BOI-004",
+            "name": "Ganoderma Coffee",
+            "category": "thes-boissons",
+            "price": 0,
+            "quantity": 0,
+            "weight": 0.2,
+            "short_description": "Café de la gamme Green World, présenté en sachets.",
+            "description": "Café de la gamme Green World, présenté en sachets. Le mode d’emploi et la composition figurent sur l’emballage."
+        },
+        {
+            "sku": "GW-VIT-001",
+            "name": "Vitamin C Tablet",
+            "category": "vitamines-mineraux",
+            "price": 0,
+            "quantity": 0,
+            "weight": 0.2,
+            "short_description": "Complément alimentaire de la gamme Green World, en comprimés.",
+            "description": "Complément alimentaire de la gamme Green World, en comprimés. Le mode d’emploi et la composition figurent sur l’emballage."
+        },
+        {
+            "sku": "GW-VIT-002",
+            "name": "Zinc Tablet",
+            "category": "vitamines-mineraux",
+            "price": 0,
+            "quantity": 0,
+            "weight": 0.2,
+            "short_description": "Complément alimentaire de la gamme Green World, en comprimés.",
+            "description": "Complément alimentaire de la gamme Green World, en comprimés. Le mode d’emploi et la composition figurent sur l’emballage."
+        },
+        {
+            "sku": "GW-VIT-003",
+            "name": "Calcium Capsule",
+            "category": "vitamines-mineraux",
+            "price": 0,
+            "quantity": 0,
+            "weight": 0.2,
+            "short_description": "Complément alimentaire de la gamme Green World, en capsules.",
+            "description": "Complément alimentaire de la gamme Green World, en capsules. Le mode d’emploi et la composition figurent sur l’emballage."
+        },
+        {
+            "sku": "GW-VIT-004",
+            "name": "Multi-Vitamins Tablet",
+            "category": "vitamines-mineraux",
+            "price": 0,
+            "quantity": 0,
+            "weight": 0.2,
+            "short_description": "Complément alimentaire de la gamme Green World, en comprimés.",
+            "description": "Complément alimentaire de la gamme Green World, en comprimés. Le mode d’emploi et la composition figurent sur l’emballage."
+        },
+        {
+            "sku": "GW-SOI-001",
+            "name": "Olive Soap",
+            "category": "soins-hygiene",
+            "price": 0,
+            "quantity": 0,
+            "weight": 0.2,
+            "short_description": "Savon de la gamme Green World pour la toilette de tous les jours.",
+            "description": "Savon de la gamme Green World pour la toilette de tous les jours. Le mode d’emploi et la composition figurent sur l’emballage."
+        },
+        {
+            "sku": "GW-SOI-002",
+            "name": "Herbs Toothpaste",
+            "category": "soins-hygiene",
+            "price": 0,
+            "quantity": 0,
+            "weight": 0.2,
+            "short_description": "Dentifrice de la gamme Green World pour l’hygiène bucco-dentaire quotidienne.",
+            "description": "Dentifrice de la gamme Green World pour l’hygiène bucco-dentaire quotidienne. Le mode d’emploi et la composition figurent sur l’emballage."
+        },
+        {
+            "sku": "GW-SOI-003",
+            "name": "SMILIFE Sanitary Napkin",
+            "category": "soins-hygiene",
+            "price": 0,
+            "quantity": 0,
+            "weight": 0.2,
+            "short_description": "Serviettes hygiéniques de la gamme Green World.",
+            "description": "Serviettes hygiéniques de la gamme Green World. Le mode d’emploi et la composition figurent sur l’emballage."
+        }
+    ]
+}
